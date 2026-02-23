@@ -1,5 +1,8 @@
 #!/bin/bash
 # Landlord News Aggregator - Simple runner
+# Usage: ./run.sh [start_date]
+# Example: ./run.sh 2026-02-20
+# Example: ./run.sh 7 (days back)
 
 set -e
 
@@ -26,6 +29,11 @@ fi
 
 # Run the aggregator
 echo "Starting aggregator..."
-python3 main.py
+if [ -z "$1" ]; then
+    python3 main.py
+else
+    # Pass start date as stdin for first run override
+    echo "$1" | python3 main.py
+fi
 
 echo "Done! Check articles.csv for results."

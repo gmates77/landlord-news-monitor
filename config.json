@@ -2,9 +2,7 @@
   "rss_feeds": [
     "https://feeds.bloomberg.com/markets/news.rss",
     "https://feeds.reuters.com/reuters/businessNews",
-    "https://feeds.cnbc.com/id/100003114/,",
     "https://feeds.cnbc.com/id/100003114/",
-    "https://www.cnbc.com/id/100003114/rss.html",
     "https://news.ycombinator.com/rss",
     "https://www.reddit.com/r/news/.rss",
     "https://feeds.aol.com/en/news/latest"
@@ -29,5 +27,6 @@
   ],
   "ollama_model": "llama3.1:8b",
   "ollama_url": "http://localhost:11434",
-  "output_file": "articles.csv"
+  "output_file": "articles.csv",
+  "last_run_file": ".last_run"
 }
